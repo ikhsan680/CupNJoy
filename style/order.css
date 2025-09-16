@@ -1,0 +1,415 @@
+/* ============================
+   ORDER PAGE STYLING
+   ============================ */
+
+/* Bungkus section */
+/* ============================
+   ORDER PAGE STYLING (UPDATED)
+   ============================ */
+
+/* Bungkus section */
+#pesan {
+  position: relative;
+  background: linear-gradient(to bottom, #fff1e4, #ffd1a2);
+  padding: 60px 20px;
+  overflow: hidden;
+}
+
+/* Elemen dekorasi kiri atas */
+#pesan::before {
+  content: "";
+  position: absolute;
+  left: -60px;   /* agak keluar biar setengah lingkaran aja */
+  top: 10%;
+  width: 180px;
+  height: 180px;
+  background: rgba(255, 166, 0, 0.15);
+  border-radius: 50%;
+  animation: floatSlow 8s ease-in-out infinite alternate;
+  z-index: 1;
+}
+
+/* Elemen dekorasi kanan bawah */
+#pesan::after {
+ content: "";
+  position: absolute;
+  right: -80px;   /* keluar dikit biar ga nutup form */
+  top: 70%;       /* dipindah dari bawah ke atas */
+  width: 220px;
+  height: 220px;
+  background: rgba(255, 102, 0, 0.18);
+  border-radius: 50%;
+  animation: floatSlow2 10s ease-in-out infinite alternate;
+  z-index: 1;
+}
+
+/* Animasi lembut */
+@keyframes floatSlow {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-40px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes floatSlow2 {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(60px); }
+  100% { transform: translateY(0); }
+}
+
+
+/* Kotak form */
+#pesan .form-wrapper {
+  max-width: 600px;
+  margin: auto;
+  background: #fff;
+  padding: 35px 40px;
+  border-radius: 16px;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.253);
+  opacity: 0; /* awalnya tersembunyi */
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+  position: relative;
+  z-index: 2; /* biar di atas dekorasi */
+}
+
+/* Efek muncul bercahaya saat scroll */
+#pesan .form-wrapper.show {
+  opacity: 1;
+  transform: translateY(0);
+  box-shadow: 0 8px 35px rgba(177, 129, 98, 0.35);
+}
+
+/* Glow saat mouse hover */
+#pesan .form-wrapper:hover {
+  box-shadow: 0 0 25px rgba(255, 102, 0, 0.6),
+              0 0 45px rgba(255, 102, 0, 0.4);
+  transition: box-shadow 0.4s ease;
+}
+
+/* Judul */
+#pesan h2 {
+  text-align: center;
+  font-size: 33px;
+  font-weight: 700;
+  color: #ff6600;
+  margin-bottom: 13px;
+  font-family: 'Poppins', sans-serif; /* tambahkan ini */
+}
+
+
+#pesan .form-desc {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+  font: 18px 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Layout form */
+.order-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 15px;
+  transition: 0.3s;
+  background: #fafafa;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #ff6600;
+  background: #fff;
+  outline: none;
+  box-shadow: 0 0 8px rgba(255, 102, 0, 0.2);
+}
+
+/* Form row (2 kolom) */
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+.form-row .half {
+  flex: 1;
+}
+
+/* Tombol */
+.btn-submit {
+  background: #ff6600;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-submit:hover {
+  background: #e55b00;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* ============================
+   MENU DALAM FORM ORDER
+   ============================ */
+.menu-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.menu-item {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 15px;
+  width: 160px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.menu-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(255, 102, 0, 0.4);
+}
+
+.menu-item img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.menu-item .menu-name {
+  display: block;
+  font-weight: bold;
+  margin: 8px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.qty-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.qty-box input {
+  width: 45px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 5px;
+  font-size: 15px;
+  background: #fafafa;
+}
+
+.qty-btn {
+  background: #ff6600;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background 0.2s ease;
+}
+
+.qty-btn:hover {
+  background: #e55b00;
+}
+
+.qty-btn:active {
+  transform: scale(0.9);
+}
+.confirm-rules {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 15px 0;
+  font-size: 15px;
+  color: #333;
+}
+
+.confirm-rules input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+.confirm-rules label {
+  cursor: pointer;
+}
+.btn-submit:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+/* ============================
+   PERBAIKAN RADIO BUTTON
+   ============================ */
+.radio-group {
+  display: flex;
+  gap: 20px; /* jarak antar opsi */
+  align-items: center;
+  flex-wrap: wrap; /* agar responsif di layar kecil */
+  margin-top: 6px;
+}
+
+.radio-inline {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.radio-inline input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  margin: 0; /* hilangkan margin default */
+}
+
+
+/* ============================
+   RESPONSIVE
+   ============================ */
+
+/* Tablet */
+@media (max-width: 768px) {
+  #pesan {
+    padding: 50px 40px;
+  }
+
+  #pesan .form-wrapper {
+    padding: 30px 25px;
+    max-width: 500px;
+  }
+
+  #pesan h2 {
+    font-size: 24px;
+  }
+
+  #pesan .form-desc {
+    font-size: 14px;
+    margin-bottom: 25px;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+
+  .btn-submit {
+    padding: 12px;
+    font-size: 15px;
+  }
+
+  .menu-options {
+    gap: 15px;
+  }
+
+  .menu-item {
+    width: 140px;
+  }
+
+  .menu-item img {
+    height: 100px;
+  }
+
+  .menu-item .menu-name {
+    font-size: 14px;
+  }
+
+  .qty-box input {
+    width: 40px;
+    font-size: 14px;
+  }
+
+  .qty-btn {
+    padding: 5px 9px;
+    font-size: 15px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  #pesan {
+    padding: 40px 10px;
+  }
+
+  #pesan .form-wrapper {
+    padding: 25px 15px;
+    max-width: 90%;
+  }
+
+  #pesan h2 {
+    font-size: 20px;
+  }
+
+  #pesan .form-desc {
+    font-size: 13px;
+    margin-bottom: 20px;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .btn-submit {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .menu-options {
+    gap: 12px;
+  }
+
+  .menu-item {
+    width: 120px;
+    padding: 12px;
+  }
+
+  .menu-item img {
+    height: 90px;
+  }
+
+  .menu-item .menu-name {
+    font-size: 13px;
+  }
+
+  .qty-box input {
+    width: 35px;
+    font-size: 13px;
+  }
+
+  .qty-btn {
+    padding: 4px 8px;
+    font-size: 14px;
+  }
+}

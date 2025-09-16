@@ -1,0 +1,198 @@
+/* reset supaya background full */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+
+/* container login & register */
+.login-container,
+.register-container {
+  min-height: 100vh; /* full tinggi layar */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom, #ffd1a2 0%, #fff1e4 100%);
+  padding: 20px;
+}
+
+/* box login & register */
+.login-box,
+.register-box {
+  background: #fff;
+  padding: 35px 40px 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 28px #ff660033, 0 2px 6px #ff660011;
+  width: 100%;
+  max-width: 360px;
+  text-align: center;
+}
+
+.login-box h2,
+.register-box h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #ff6600;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+/* input umum */
+.login-box input,
+.register-box input {
+  width: 100%;
+  padding: 11px 15px;
+  margin-bottom: 16px;
+  border: 1.3px solid #ffd1a2;
+  border-radius: 8px;
+  font-size: 15px;
+  background: #fff9f3;
+  transition: border 0.2s, box-shadow 0.2s;
+  box-sizing: border-box;
+}
+
+.login-box input:focus,
+.register-box input:focus {
+  outline: none;
+  border-color: #ff873a;
+  box-shadow: 0 0 6px #ff873a44;
+}
+
+/* password dengan icon mata */
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-bottom: 1px; /* supaya jaraknya sama dengan input lain */
+}
+.password-wrapper input {
+  width: 100%;
+  padding: 11px 40px 11px 15px; /* ada ruang kanan untuk icon */
+  box-sizing: border-box;
+}
+.password-wrapper i {
+  position: absolute;
+  right: 12px;
+  top: 38%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #555;
+}
+
+/* tombol */
+.login-box button,
+.register-box button {
+  background: #ff6600;
+  color: #fff;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.18s;
+  box-shadow: 0 2px 8px #ffd1a233;
+}
+
+.login-box button:hover,
+.register-box button:hover {
+  background: #ff873a;
+}
+
+.login-box p,
+.register-box p {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #7d5a18;
+}
+
+.login-box a,
+.register-box a {
+  color: #ff6600;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-box a:hover,
+.register-box a:hover {
+  text-decoration: underline;
+}
+
+/* pesan error */
+.msg {
+  background: #fff3e1;
+  color: #ff6600;
+  padding: 10px 14px;
+  border-radius: 7px;
+  margin: 12px auto;
+  font-weight: 500;
+  border: 1.2px solid #ffd1a2;
+  text-align: center;
+  font-size: 15px;
+  max-width: 360px;
+}
+
+/* Responsive tablet (≤768px) */
+@media (max-width: 768px) {
+  .login-container,
+  .register-container {
+    padding: 15px;
+  }
+
+  .login-box,
+  .register-box {
+    padding: 28px 30px 25px 30px;
+    max-width: 300px;
+  }
+
+  .login-box h2,
+  .register-box h2 {
+    font-size: 20px;
+  }
+
+  .login-box input,
+  .register-box input,
+  .login-box button,
+  .register-box button {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+
+  .login-box p,
+  .register-box p {
+    font-size: 13px;
+  }
+}
+
+/* Responsive mobile kecil (≤480px) */
+@media (max-width: 480px) {
+  .login-container,
+  .register-container {
+    padding: 10px;
+  }
+
+  .login-box,
+  .register-box {
+    padding: 22px 25px 20px 25px;
+    max-width: 260px;
+  }
+
+  .login-box h2,
+  .register-box h2 {
+    font-size: 18px;
+  }
+
+  .login-box input,
+  .register-box input,
+  .login-box button,
+  .register-box button {
+    font-size: 13px;
+    padding: 9px 11px;
+  }
+
+  .login-box p,
+  .register-box p {
+    font-size: 12px;
+  }
+}

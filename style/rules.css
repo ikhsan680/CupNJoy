@@ -1,0 +1,181 @@
+.rules-section {
+  width: 100%;
+  padding: 60px 80px; /* padding kiri dan kanan dikit aja */
+  background-color: #fff1e4;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  box-sizing: border-box; /* pastikan padding masuk ke width */
+}
+
+.rules-section h2 {
+  font-size: 32px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 750;
+  color: #3f3f3f;
+  margin-bottom: 15px;
+}
+
+.rules-section p {
+  color: #53391e;
+  font-size: 19px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Tombol toggle */
+.rules-section .toggle-btn {
+  background: #ff6600;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 650;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 21px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.rules-section .toggle-btn:hover {
+  background: #ff8432;
+}
+
+/* Konten rules tersembunyi awalnya */
+.rules-section .rules-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.6s ease;
+  margin-top: 20px;
+}
+
+/* Saat dibuka */
+.rules-section .rules-content.open {
+  max-height: 1000px; /* pastikan cukup menampung semua isi */
+}
+
+/* Subjudul */
+.rules-section .rules-content h3 {
+  font-size: 24px;
+  color: #4a3b2f;
+  margin-bottom: 15px;
+  border-bottom: 3px solid #ff8432;
+  display: inline-block;
+  padding-bottom: 6px;
+}
+
+/* Daftar aturan */
+.rules-section .rules-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 30px auto;
+  max-width: 100%; /* full-width */
+  text-align: left;
+}
+
+.rules-section .rules-content ul li {
+  background: rgba(255, 255, 255, 0.7);
+  margin: 5px 0;
+  padding: 5px 16px;
+  border-left: 6px solid #ff8432;
+  border-radius: 6px;
+  color: #4a3b2f;
+  font-size: 16px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Efek hover tiap aturan */
+.rules-section .rules-content ul li:hover {
+  transform: translateX(4px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Checkbox bagian persetujuan */
+.rules-section .form-group {
+  margin-top: 30px;
+}
+
+.rules-section .form-group label {
+  font-size: 17px;
+  color: #ff6600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  line-height: 1.4;
+}
+
+.rules-section .form-group input[type="checkbox"] {
+  margin: 0;
+  accent-color: #ffffff;
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+}
+
+/* ===================== */
+/* Tambahan responsif     */
+/* ===================== */
+
+/* Tablet ≤768px */
+@media (max-width: 768px) {
+  .rules-section {
+    padding: 40px 15px;
+  }
+  .rules-section h2 {
+    font-size: 26px;
+  }
+  .rules-section p {
+    font-size: 17px;
+  }
+  .rules-section .toggle-btn {
+    font-size: 20px;
+    padding: 10px 16px;
+    border-radius: 18px;
+  }
+  .rules-section .rules-content h3 {
+    font-size: 21px;
+  }
+  .rules-section .rules-content ul li {
+    font-size: 16px;
+    padding: 10px 12px;
+  }
+  .rules-section .form-group label {
+    font-size: 15px;
+    gap: 10px;
+  }
+  .rules-section .form-group input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* Ponsel ≤480px */
+@media (max-width: 480px) {
+  .rules-section {
+    padding: 40px 20px;
+  }
+  .rules-section h2 {
+    font-size: 22px;
+  }
+  .rules-section p {
+    font-size: 15px;
+  }
+  .rules-section .toggle-btn {
+    font-size: 18px;
+    padding: 9px 14px;
+    border-radius: 16px;
+  }
+  .rules-section .rules-content h3 {
+    font-size: 19px;
+  }
+  .rules-section .rules-content ul li {
+    font-size: 15px;
+    padding: 9px 10px;
+  }
+  .rules-section .form-group label {
+    font-size: 13px;
+    gap: 8px;
+  }
+  .rules-section .form-group input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+  }
+}

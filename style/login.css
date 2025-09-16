@@ -1,0 +1,125 @@
+/* reset supaya background full */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+
+/* container login */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom, #ffd1a2 0%, #fff1e4 100%);
+  padding: 20px;
+}
+
+/* box login */
+.login-box {
+  background: #fff;
+  padding: 35px 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 28px #ff660033, 0 2px 6px #ff660011;
+  width: 100%;
+  max-width: 360px;
+  text-align: center;
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #ff6600;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 11px 13px;
+  margin-bottom: 16px;
+  border: 1.3px solid #ffd1a2;
+  border-radius: 8px;
+  font-size: 15px;
+  background: #fff9f3;
+  transition: border 0.2s, box-shadow 0.2s;
+  box-sizing: border-box;
+}
+
+.login-box input:focus {
+  outline: none;
+  border-color: #ff873a;
+  box-shadow: 0 0 6px #ff873a44;
+}
+
+.login-box button {
+  background: #ff6600;
+  color: #fff;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.18s;
+  box-shadow: 0 2px 8px #ffd1a233;
+  box-sizing: border-box;
+}
+
+.login-box button:hover {
+  background: #ff873a;
+}
+
+.login-box p {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #7d5a18;
+}
+
+.login-box a {
+  color: #ff6600;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-box a:hover {
+  text-decoration: underline;
+}
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding: 11px 40px 11px 13px; /* kanan dikasih space buat icon */
+  border: 1.3px solid #ffd1a2;
+  border-radius: 8px;
+  font-size: 15px;
+  background: #fff9f3;
+  box-sizing: border-box;
+}
+
+.password-wrapper i {
+  position: absolute;
+  right: 12px;
+  top: 38%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #555;
+}
+
+
+/* Responsive */
+@media (max-width: 480px) {
+  .login-box {
+    padding: 25px 20px;
+    max-width: 280px;
+  }
+  .login-box h2 {
+    font-size: 20px;
+  }
+}

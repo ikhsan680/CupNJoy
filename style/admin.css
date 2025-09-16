@@ -1,0 +1,423 @@
+/* style/admin.css */
+/* === HEADER LOGIN === */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 28px;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  background: #fff;
+  box-shadow: 0 2px 8px #ff660022;
+  position: fixed;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+  color: #ff6600;
+  margin-left: 20px;
+}
+
+.logo span {
+  color: #2e2e2e; /* opsional buat beda warna */
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  margin-right: 100px;
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 20px;
+  color: #2e2e2e;
+  transition: color 0.2s;
+  position: relative;
+  padding: 6px 4px;
+}
+
+nav a:hover {
+  color: #ff6600;
+}
+
+nav a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -3px;
+  left: 0;
+  background-color: #ff6600;
+  transition: width 0.3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 24px;
+}
+
+.table-pesanan {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.table-pesanan th,
+.table-pesanan td {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+  vertical-align: top;
+}
+
+.table-pesanan th {
+  background: #f5f5f5;
+  font-weight: bold;
+}
+
+.table-pesanan tr:nth-child(even) {
+  background: #fafafa;
+}
+
+.table-pesanan ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.status {
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.status.menunggu {
+  background: #ffeeba;
+  color: #856404;
+}
+
+.status.dibuat {
+  background: #b8daff;
+  color: #004085;
+}
+
+.status.diantar {
+  background: #c3e6cb;
+  color: #155724;
+}
+
+/* Tombol aksi */
+.btn {
+  display: inline-block;
+  padding: 6px 10px;
+  margin: 2px;
+  border-radius: 4px;
+  font-size: 13px;
+  text-decoration: none;
+  color: #fff;
+}
+
+.btn-wait {
+  background: #ffc107;
+}
+.btn-wait:hover {
+  background: #e0a800;
+}
+
+.btn-make {
+  background: #007bff;
+}
+.btn-make:hover {
+  background: #0056b3;
+}
+
+.btn-send {
+  background: #8a8a8a;
+}
+.btn-send:hover {
+  background: #525252;
+}
+/* Tombol Tolak & Terima */
+.btn-danger {
+  background: #dc3545;     /* merah */
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s;
+}
+.btn-danger:hover {
+  background: #a71d2a;
+}
+
+.btn-success {
+  background: #28a745;     /* hijau */
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s;
+}
+.btn-success:hover {
+  background: #1c7c31;
+}
+
+.table-stok {
+  margin: 20px auto;        /* kasih margin otomatis kiri kanan */
+  width: 80%;               /* biar ga full width, jadi lebih enak dilihat */
+  border-collapse: collapse;
+  font-size: 14px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.table-stok th,
+.table-stok td {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  text-align: center;       /* isi cell ke tengah */
+  vertical-align: middle;
+}
+
+.table-stok th {
+  background: #ffb341;
+  font-weight: bold;
+}
+.title-stok {
+  margin: 20px 0 0 140px;
+  color: #333;
+  font-size: 24px;
+}
+.btn-update {
+   background: #17a2b8; color: #fff; border: none; padding: 6px 12px; border-radius: 6px; font-size: 13px; cursor: pointer; transition: 0.2s; 
+  }
+.btn-update:hover 
+{ background: #138496; 
+}
+/* ======== Tabel History ======== */
+.table-history {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.table-history th,
+.table-history td {
+  border: 1px solid #ddd;
+  padding: 8px 12px;
+  text-align: center;
+}
+
+.table-history th {
+  background-color: #f5f5f5;
+  font-weight: bold;
+}
+
+/* ======== Tombol Edit ======== */
+.btn-edit {
+  background-color: #ff9800;
+  color: white;
+  padding: 5px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.btn-edit:hover {
+  background-color: #e68900;
+}
+
+/* Form agar tombol tidak terlalu mepet */
+.form-edit {
+  display: inline-block;
+  margin: 0;
+}
+.aksi-history {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-edit {
+  background-color: #ff9800;
+  color: #fff;
+  padding: 5px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.alert-edit {
+  color: #d32f2f; /* merah seperti alert */
+  font-size: 12px;
+}
+
+/* style/admin.css */
+
+/* === RESPONSIVE FIX === */
+
+/* Tablet (≤ 768px) */
+@media (max-width: 768px) {
+  header {
+    flex-wrap: wrap;
+    padding: 10px 16px;
+  }
+
+   .logo {
+    font-size: 30px;
+    margin-left: 10px;
+  }
+
+  nav ul {
+    gap: 12px;
+    margin-right: 40px;
+  }
+
+  nav a {
+    font-size: 16px;
+    padding: 4px 2px;
+  }
+
+  .container {
+    margin-top: 100px; /* biar nggak ketutup header */
+    padding: 12px;
+  }
+
+  .table-pesanan,
+  .table-stok {
+    font-size: 13px;
+  }
+
+  .btn, .btn-update {
+    font-size: 12px;
+    padding: 5px 8px;
+  }
+}
+
+/* HP (≤ 480px) */
+@media (max-width: 480px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    padding: 8px 12px;
+  }
+
+  .logo {
+    font-size: 18px;
+    margin-bottom: 6px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    margin: 0;
+  }
+
+  nav a {
+    font-size: 14px;
+  }
+
+  .container {
+    margin-top: 110px;
+    padding: 8px;
+  }
+
+  /* Biar tabel nggak pecah, jadi bisa scroll */
+  .table-pesanan,
+  .table-stok {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .table-pesanan th, .table-pesanan td,
+  .table-stok th, .table-stok td {
+    padding: 6px;
+    font-size: 12px;
+  }
+
+  .btn, .btn-update {
+    font-size: 11px;
+    padding: 4px 6px;
+  }
+  @media (max-width: 480px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    padding: 8px 12px;
+  }
+
+  .logo {
+    font-size: 18px;
+    margin-bottom: 6px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    margin: 0;
+  }
+
+  nav a {
+    font-size: 14px;
+  }
+
+  .container {
+    margin-top: 110px;
+    padding: 8px;
+  }
+
+  /* Biar tabel nggak pecah di layar kecil */
+  .table-pesanan,
+  .table-stok,
+  .table-history {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .table-pesanan th, .table-pesanan td,
+  .table-stok th, .table-stok td,
+  .table-history th, .table-history td {
+    padding: 6px;
+    font-size: 12px;
+  }
+
+  .btn, .btn-update {
+    font-size: 11px;
+    padding: 4px 6px;
+  }
+}
+}

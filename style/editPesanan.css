@@ -1,0 +1,200 @@
+/* Background halaman */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background: linear-gradient(to bottom, #ffd1a2 0%, #fff1e4 100%);
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #3d2c1a;
+}
+
+/* Supaya main isi tetap fleksibel */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Overlay */
+.overlay {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card container */
+.edit-card {
+  width: 100%;
+  max-width: 520px;
+  background: #fff;
+  padding: 28px 24px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px #ff660022;
+  border: 1.5px solid #ffd1a2;
+}
+
+/* Heading */
+.edit-card h2 {
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+  color: #ff6600;
+  margin-bottom: 22px;
+}
+
+/* Form */
+.order-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  color: #ff6600;
+  margin-bottom: 6px;
+  font-size: 15px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1.3px solid #ffd1a2;
+  background: #fff9f3;
+  font-size: 15px;
+  color: #3d2c1a;
+  box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #ff6600;
+  box-shadow: 0 0 0 2px #ff660033;
+}
+
+/* Menu item */
+.menu-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.menu-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff3e7;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1.3px solid #ffd1a2;
+  box-shadow: 0 2px 6px #ffd1a233;
+}
+.menu-item img {
+  width: 38px;
+  height: 38px;
+  border-radius: 6px;
+  object-fit: cover;
+  border: 1px solid #ffd1a2;
+}
+.menu-item span {
+  flex-grow: 1;
+  font-weight: 600;
+  margin-left: 10px;
+  color: #4b3b1d;
+  font-size: 14px;
+}
+.menu-item input {
+  width: 48px;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ffd1a2;
+  background: #fffefb;
+  text-align: center;
+  font-weight: 600;
+  color: #ff6600;
+}
+
+/* Button */
+.btn-edit {
+  background: #ff6600;
+  border: none;
+  padding: 11px;
+  color: #fff;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.18s, transform 0.13s;
+}
+.btn-edit:hover {
+  background: #ff873a;
+  transform: translateY(-2px);
+}
+
+/* Tombol kembali */
+.btn-back {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 7px 12px;
+  background: #fff3e7;
+  border: 1px solid #ffd1a2;
+  border-radius: 8px;
+  color: #ff6600;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s;
+}
+.btn-back:hover {
+  background: #ff6600;
+  color: #fff;
+}
+.stok {
+  margin-top: 8px;
+  padding: 3px 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ff6600;
+  border-radius: 8px;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .edit-card {
+    padding: 20px 16px;
+  }
+  .edit-card h2 {
+    font-size: 19px;
+  }
+  .stok{
+    font-size: 11px;
+    padding: 2px 6px 2px 20px;
+  }
+  .menu-item{
+    padding-right: 2px;
+    
+  }
+  .menu-item input{
+    width: 40px;
+    font-size: 14px;
+  }
+  .menu-item span {
+    font-size: 13px;
+    padding-right: 10px;
+    padding-left: 6px;
+  }
+  .menu-item img {
+    width: 38px;
+    height: 38px;
+  }
+  .btn-edit {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

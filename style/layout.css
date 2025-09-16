@@ -1,0 +1,142 @@
+/* === Section Lokasi === */
+.lokasi-section {
+  padding: 50px 20px 50px 20px;
+  text-align: center;
+  background: linear-gradient(to bottom, #ffd1a2, #ffe3e3);
+  min-height: 500px;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease-in-out;
+}
+
+.lokasi-section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.lokasi-section h2 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  color: #5a2d0c;
+}
+
+/* Semua paragraf di lokasi section */
+.lokasi-section p {
+  color: #222;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Paragraf judul alamat */
+.alamat-title {
+  color: #ff6600;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+/* Wrapper alamat dan maps */
+.lokasi-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+/* Alamat */
+.lokasi-wrapper .alamat{
+  flex: 1 1 200px;
+  max-width: 450px;
+  text-align: left;
+  padding-top: 30px;
+}
+
+/* Maps */
+.lokasi-wrapper .maps {
+  flex: 1 1 300px;
+  max-width: 450px;
+  text-align: center;
+}
+
+.lokasi-wrapper .alamat h3 {
+  color: #ff6600;
+  margin-bottom: 10px;
+}
+
+.lokasi-wrapper .alamat p strong {
+  color: #5a2d0c;
+}
+
+/* Maps iframe */
+.maps iframe {
+  width: 100%;
+  height: 250px;
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Tablet ≤768px */
+@media (max-width: 768px) {
+  .lokasi-wrapper {
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+
+  .lokasi-wrapper .alamat {
+    text-align: left;
+    padding-top: 0;
+    margin: 0 0 2px 0; /* jarak minimal ke maps */
+  }
+
+  .maps iframe {
+    width: 400px;
+    height: 290px;
+    margin-top: 0; /* hapus jarak tambahan */
+  }
+
+  .lokasi-section h2 {
+    font-size: 1.9rem;
+    margin-bottom: 15px;
+    
+  }
+
+  .lokasi-section p {
+    font-size: 20px;
+    margin-bottom: 2px;
+  }
+}
+
+/* Mobile ≤480px */
+@media (max-width: 480px) {
+  .lokasi-wrapper {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .lokasi-wrapper .alamat {
+    padding-top: 0;
+    margin: 0 0 1px 0; /* jarak sangat minimal ke maps */
+    text-align: left;
+  }
+
+  .maps iframe {
+    width: 325px;
+    height: 250px;
+    margin-top: 0; /* hapus jarak */
+  }
+
+  .lokasi-section h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+
+  .lokasi-section p {
+    font-size: 16px;
+    margin-bottom: 1px; /* sangat rapat */
+  }
+}
+
+
